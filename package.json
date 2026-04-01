@@ -1,0 +1,18 @@
+{
+  "name": "redx64-panel",
+  "version": "1.0.0",
+  "description": "Remote Device Control Panel - Make By @REDX_64",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "node-telegram-bot-api": "^0.61.0",
+    "multer": "^1.4.5-lts.1",
+    "body-parser": "^1.20.2",
+    "axios": "^1.6.0",
+    "uuid": "^9.0.0"
+  }
+}
